@@ -64,28 +64,29 @@ const INSTAGRAM_URL = 'https://www.instagram.com/my.smartbasket/';
    image (public/instagram/, 4:5, ~480x600 WebP), href, caption y date. */
 const INSTAGRAM_POSTS = [
   {
-    href: 'https://www.instagram.com/my.smartbasket/reel/DffkOfTRz7t/',
-    image: '/instagram/empieza-a-ahorrar-hoy.webp',
-    alt: 'Vídeo de MySmartBasket: la app en un móvil comparando el precio de un producto entre supermercados, con el texto «tu súper»',
-    caption: 'Empieza a ahorrar hoy. MySmartBasket ya está disponible.',
-    date: '8 nov 2026',
+    href: 'https://www.instagram.com/my.smartbasket/reel/Df92OrqxzkO/',
+    image: '/instagram/mercadona-no-quiere-que-sepas-esto.webp',
+    alt: 'Vídeo de MySmartBasket: un chico con camiseta blanca habla a cámara con un micrófono en un despacho',
+    caption: 'Mercadona no quiere que sepas esto. MySmartBasket ya está disponible.',
+    date: '20 nov 2026',
     isReel: true,
   },
   {
-    href: 'https://www.instagram.com/my.smartbasket/p/DfXMkVKjMe8/',
-    image: '/instagram/google-play-cuatro-supermercados.webp',
-    alt: 'Portada del carrusel «Misma cesta. Cuatro supermercados.» con la pregunta «¿Cuál sale más barata?»',
-    caption: 'Misma cesta, cuatro supermercados. MySmartBasket ya está disponible en Google Play.',
-    date: '5 nov 2026',
+    href: 'https://www.instagram.com/my.smartbasket/reel/Df5U1IBsiWJ/',
+    image: '/instagram/motivos-pagas-de-mas.webp',
+    alt: 'Vídeo de MySmartBasket: un chico habla a cámara con el texto «3 motivos pagas de más»',
+    caption: 'Estos son los motivos por los que pagas más cada semana. MySmartBasket ya está disponible.',
+    date: '18 nov 2026',
+    isReel: true,
   },
   {
-    href: 'https://www.instagram.com/my.smartbasket/p/DfAE0RyDDQu/',
-    image: '/instagram/ranking-octubre.webp',
-    alt: 'Ranking del mes: cuál es la mejor cadena de supermercados según los usuarios, con los logos de Mercadona, Día, Lidl y Aldi',
-    caption: 'Ya tenemos el ranking de octubre. Mira los resultados y elige dónde empezar a ahorrar.',
-    date: '27 oct 2026',
+    href: 'https://www.instagram.com/my.smartbasket/reel/Df2vVIoRvr_/',
+    image: '/instagram/adivina-donde-sale-mas-barata.webp',
+    alt: 'Vídeo animado de MySmartBasket: un personaje ilustrado saluda junto al texto «Adivina dónde sale más barata esta compra»',
+    caption: 'Adivina dónde sale más barata esta compra. MySmartBasket ya está disponible.',
+    date: '17 nov 2026',
+    isReel: true,
   },
-
 ];
 
 function updateConsentMode(value: 'granted' | 'denied'): void {
