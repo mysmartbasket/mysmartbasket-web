@@ -64,27 +64,27 @@ const INSTAGRAM_URL = 'https://www.instagram.com/my.smartbasket/';
    image (public/instagram/, 4:5, ~480x600 WebP), href, caption y date. */
 const INSTAGRAM_POSTS = [
   {
+    href: 'https://www.instagram.com/my.smartbasket/reel/Dgh3p-Oxapl/',
+    image: '/instagram/quien-debe-que-companeros-de-piso.webp',
+    alt: 'Vídeo de MySmartBasket: un chico animado con sudadera mostaza mira el móvil sorprendido bajo el texto «¿Quién debe qué?»',
+    caption: '¿Te pasa esto con tus compañeros de piso? Ya sabes cómo evitarlo. Descarga MySmartBasket.',
+    date: '4 dic 2026',
+    isReel: true,
+  },
+  {
+    href: 'https://www.instagram.com/my.smartbasket/reel/DgawyP0xCwK/',
+    image: '/instagram/aldi-supermercado-habitual.webp',
+    alt: 'Vídeo de MySmartBasket: un chico con camiseta blanca habla a cámara en su escritorio bajo el texto «¿Tu marca favorita?»',
+    caption: '¿ALDI es tu supermercado habitual? MySmartBasket, ya disponible.',
+    date: '1 dic 2026',
+    isReel: true,
+  },
+  {
     href: 'https://www.instagram.com/my.smartbasket/p/DgVIQYtjNAh/',
     image: '/instagram/ranking-noviembre-estudiantes.webp',
     alt: 'Carrusel de MySmartBasket: portada del ranking de noviembre de 2026 con el texto «¿Dónde sale más barata la compra de un estudiante?»',
     caption: 'Ranking de noviembre ya disponible. Mándaselo a tu compañero de piso que lo necesita ya.',
     date: '29 nov 2026',
-  },
-  {
-    href: 'https://www.instagram.com/my.smartbasket/reel/DgPysmPx7-J/',
-    image: '/instagram/si-compras-en-lidl.webp',
-    alt: 'Vídeo de MySmartBasket: un chico con jersey granate habla a cámara con un micrófono en la mano',
-    caption: 'Si compras en LIDL esto te interesa. MySmartBasket, ya disponible.',
-    date: '27 nov 2026',
-    isReel: true,
-  },
-  {
-    href: 'https://www.instagram.com/my.smartbasket/reel/DgIQOTTRvoF/',
-    image: '/instagram/si-compras-en-dia.webp',
-    alt: 'Vídeo de MySmartBasket: un chico con jersey granate habla a cámara bajo el texto «Si compras en Día»',
-    caption: '¿Sabías estas cosas de DÍA?',
-    date: '24 nov 2026',
-    isReel: true,
   },
 ];
 
