@@ -64,27 +64,27 @@ const INSTAGRAM_URL = 'https://www.instagram.com/my.smartbasket/';
    image (public/instagram/, 4:5, ~480x600 WebP), href, caption y date. */
 const INSTAGRAM_POSTS = [
   {
+    href: 'https://www.instagram.com/my.smartbasket/p/Dgz3cxXo1-h/',
+    image: '/instagram/congelador-mercadona-21-50.webp',
+    alt: 'Carrusel de MySmartBasket: ilustración de un congelador con gambas, guisantes, menestra, patata, cebolla, pimientos, pollo y arroz bajo el texto «Mi congelador para toda la semana con 21,50 € de Mercadona»',
+    caption: 'Congelador lleno por 21,50 €: comida para toda la semana, saludable y barata, con productos de Mercadona.',
+    date: '11 dic 2026',
+  },
+  {
+    href: 'https://www.instagram.com/my.smartbasket/reel/Dgswow9xRSc/',
+    image: '/instagram/menu-semanal-ia.webp',
+    alt: 'Vídeo de MySmartBasket: logotipo de la cesta de MySmartBasket sobre fondo oscuro con el texto «Pruébala gratis · link en bio»',
+    caption: 'Organiza tu menú semanal al mejor precio: la IA de MySmartBasket prepara tu menú y sus recetas paso a paso.',
+    date: '8 dic 2026',
+    isReel: true,
+  },
+  {
     href: 'https://www.instagram.com/my.smartbasket/reel/Dgh3p-Oxapl/',
     image: '/instagram/quien-debe-que-companeros-de-piso.webp',
     alt: 'Vídeo de MySmartBasket: un chico animado con sudadera mostaza mira el móvil sorprendido bajo el texto «¿Quién debe qué?»',
     caption: '¿Te pasa esto con tus compañeros de piso? Ya sabes cómo evitarlo. Descarga MySmartBasket.',
     date: '4 dic 2026',
     isReel: true,
-  },
-  {
-    href: 'https://www.instagram.com/my.smartbasket/reel/DgawyP0xCwK/',
-    image: '/instagram/aldi-supermercado-habitual.webp',
-    alt: 'Vídeo de MySmartBasket: un chico con camiseta blanca habla a cámara en su escritorio bajo el texto «¿Tu marca favorita?»',
-    caption: '¿ALDI es tu supermercado habitual? MySmartBasket, ya disponible.',
-    date: '1 dic 2026',
-    isReel: true,
-  },
-  {
-    href: 'https://www.instagram.com/my.smartbasket/p/DgVIQYtjNAh/',
-    image: '/instagram/ranking-noviembre-estudiantes.webp',
-    alt: 'Carrusel de MySmartBasket: portada del ranking de noviembre de 2026 con el texto «¿Dónde sale más barata la compra de un estudiante?»',
-    caption: 'Ranking de noviembre ya disponible. Mándaselo a tu compañero de piso que lo necesita ya.',
-    date: '29 nov 2026',
   },
 ];
 
