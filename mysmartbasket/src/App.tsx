@@ -64,27 +64,27 @@ const INSTAGRAM_URL = 'https://www.instagram.com/my.smartbasket/';
    image (public/instagram/, 4:5, ~480x600 WebP), href, caption y date. */
 const INSTAGRAM_POSTS = [
   {
+    href: 'https://www.instagram.com/my.smartbasket/reel/DhGejLLhM4p/',
+    image: '/instagram/la-gota-que-colma-el-vaso.webp',
+    alt: 'Vídeo de MySmartBasket: ilustración de una gota de agua que cae sobre una cartera marrón llena de billetes en una habitación oscura',
+    caption: 'La gota que colma el vaso: cada semana gastas de más. Aprende trucos para ahorrar en la compra semanal.',
+    date: '18 dic 2026',
+    isReel: true,
+  },
+  {
+    href: 'https://www.instagram.com/my.smartbasket/reel/Dg-P0N8RxVs/',
+    image: '/instagram/le-enseno-mi-compra-a-la-ia.webp',
+    alt: 'Vídeo de MySmartBasket: texto «Le enseño mi compra a la IA...» sobre un fondo verde oscuro a rayas',
+    caption: 'Errores que multiplican tu compra: la IA de MySmartBasket te muestra los mejores precios según tus gustos.',
+    date: '15 dic 2026',
+    isReel: true,
+  },
+  {
     href: 'https://www.instagram.com/my.smartbasket/p/Dgz3cxXo1-h/',
     image: '/instagram/congelador-mercadona-21-50.webp',
     alt: 'Carrusel de MySmartBasket: ilustración de un congelador con gambas, guisantes, menestra, patata, cebolla, pimientos, pollo y arroz bajo el texto «Mi congelador para toda la semana con 21,50 € de Mercadona»',
     caption: 'Congelador lleno por 21,50 €: comida para toda la semana, saludable y barata, con productos de Mercadona.',
     date: '11 dic 2026',
-  },
-  {
-    href: 'https://www.instagram.com/my.smartbasket/reel/Dgswow9xRSc/',
-    image: '/instagram/menu-semanal-ia.webp',
-    alt: 'Vídeo de MySmartBasket: logotipo de la cesta de MySmartBasket sobre fondo oscuro con el texto «Pruébala gratis · link en bio»',
-    caption: 'Organiza tu menú semanal al mejor precio: la IA de MySmartBasket prepara tu menú y sus recetas paso a paso.',
-    date: '8 dic 2026',
-    isReel: true,
-  },
-  {
-    href: 'https://www.instagram.com/my.smartbasket/reel/Dgh3p-Oxapl/',
-    image: '/instagram/quien-debe-que-companeros-de-piso.webp',
-    alt: 'Vídeo de MySmartBasket: un chico animado con sudadera mostaza mira el móvil sorprendido bajo el texto «¿Quién debe qué?»',
-    caption: '¿Te pasa esto con tus compañeros de piso? Ya sabes cómo evitarlo. Descarga MySmartBasket.',
-    date: '4 dic 2026',
-    isReel: true,
   },
 ];
 
