@@ -64,27 +64,28 @@ const INSTAGRAM_URL = 'https://www.instagram.com/my.smartbasket/';
    image (public/instagram/, 4:5, ~480x600 WebP), href, caption y date. */
 const INSTAGRAM_POSTS = [
   {
-    href: 'https://www.instagram.com/my.smartbasket/reel/DhGejLLhM4p/',
-    image: '/instagram/la-gota-que-colma-el-vaso.webp',
-    alt: 'Vídeo de MySmartBasket: ilustración de una gota de agua que cae sobre una cartera marrón llena de billetes en una habitación oscura',
-    caption: 'La gota que colma el vaso: cada semana gastas de más. Aprende trucos para ahorrar en la compra semanal.',
-    date: '18 dic 2026',
+    href: 'https://www.instagram.com/my.smartbasket/reel/DhdrhPBoB3F/',
+    image: '/instagram/en-que-super-sale-mas-barata.webp',
+    alt: 'Vídeo de MySmartBasket: dibujo en un cuaderno de un monigote con un móvil, tres tiendas con la del centro rodeada en verde y una lista «Tu compra» con leche, pasta y tomate',
+    caption: 'Apuntas tu lista una vez y te dice en qué súper te sale más barata. Empezar es gratis.',
+    date: '27 dic 2026',
     isReel: true,
   },
   {
-    href: 'https://www.instagram.com/my.smartbasket/reel/Dg-P0N8RxVs/',
-    image: '/instagram/le-enseno-mi-compra-a-la-ia.webp',
-    alt: 'Vídeo de MySmartBasket: texto «Le enseño mi compra a la IA...» sobre un fondo verde oscuro a rayas',
-    caption: 'Errores que multiplican tu compra: la IA de MySmartBasket te muestra los mejores precios según tus gustos.',
-    date: '15 dic 2026',
+    href: 'https://www.instagram.com/my.smartbasket/reel/DhbHjkvowsY/',
+    image: '/instagram/ensenale-tu-ticket-a-tu-madre.webp',
+    alt: 'Vídeo de MySmartBasket: dibujo en un cuaderno de un monigote tumbado junto a un ticket y otro con moño y gesto serio, con el texto «no sales vivo?» y un sello rojo «GAME OVER»',
+    caption: 'Enséñale tu ticket del súper a tu madre y no sales vivo. Apunta la compra y mira dónde te sale más barata.',
+    date: '26 dic 2026',
     isReel: true,
   },
   {
-    href: 'https://www.instagram.com/my.smartbasket/p/Dgz3cxXo1-h/',
-    image: '/instagram/congelador-mercadona-21-50.webp',
-    alt: 'Carrusel de MySmartBasket: ilustración de un congelador con gambas, guisantes, menestra, patata, cebolla, pimientos, pollo y arroz bajo el texto «Mi congelador para toda la semana con 21,50 € de Mercadona»',
-    caption: 'Congelador lleno por 21,50 €: comida para toda la semana, saludable y barata, con productos de Mercadona.',
-    date: '11 dic 2026',
+    href: 'https://www.instagram.com/my.smartbasket/reel/DhYuwOIoAUb/',
+    image: '/instagram/260-euros-al-ano-en-la-compra.webp',
+    alt: 'Vídeo de MySmartBasket: dibujo de una cartera en un cuaderno con el texto «doscientos sesenta euros» y «260 € / año» escrito en rojo',
+    caption: 'Se te van 260 € al año en la compra y ni te das cuenta: son solo 5 € a la semana.',
+    date: '25 dic 2026',
+    isReel: true,
   },
 ];
 
