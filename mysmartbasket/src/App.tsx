@@ -954,23 +954,23 @@ const Navbar = () => {
       className="fixed top-3 sm:top-4 left-3 sm:left-4 right-3 sm:right-4 z-50"
     >
       <div
-        className={`max-w-6xl mx-auto px-4 sm:px-5 flex justify-between items-center rounded-full transition-all duration-300 ${
+        className={`max-w-6xl mx-auto px-4 sm:px-5 flex justify-between items-center gap-4 rounded-full transition-all duration-300 ${
           isScrolled
             ? 'bg-white/90 dark:bg-slate-900/85 backdrop-blur-md border border-slate-200/70 dark:border-slate-700/70 shadow-[0_8px_30px_rgba(15,23,42,0.08)] py-2'
             : 'bg-white/70 dark:bg-slate-900/60 backdrop-blur-md border border-white/60 dark:border-slate-700/40 py-2.5'
         }`}
       >
-        <a href="#top" className="flex items-center gap-2.5 group">
+        <a href="#top" className="flex items-center gap-2.5 group shrink-0 whitespace-nowrap">
           <img
             src="/android-chrome-192x192.png"
             alt="MySmartBasket logo"
             className="w-9 h-9 rounded-xl group-hover:scale-105 transition-transform"
           />
-          <span className="text-base font-extrabold tracking-tight text-brand-black dark:text-white">MySmartBasket</span>
+          <span className="text-base font-extrabold tracking-tight text-brand-black dark:text-white">MySmartBasket<sup className="ml-0.5 text-[0.55em] font-bold">®</sup></span>
         </a>
 
         {/* Desktop Nav */}
-        <div className="hidden lg:flex items-center gap-4 lg:gap-6 text-sm font-semibold text-slate-600 dark:text-slate-300 whitespace-nowrap">
+        <div className="hidden lg:flex items-center gap-4 xl:gap-6 text-sm font-semibold text-slate-600 dark:text-slate-300 whitespace-nowrap">
           <a href="#problem"      className="hover:text-brand-green transition-colors">Problema</a>
           <a href="#solution"     className="hover:text-brand-green transition-colors">Solución</a>
           <a href="#features"     className="hover:text-brand-green transition-colors">Funcionalidades</a>
@@ -1786,7 +1786,7 @@ export default function App() {
           <div className="col-span-2">
             <div className="flex items-center gap-2.5 mb-6">
               <img src="/android-chrome-192x192.png" alt="MySmartBasket logo" className="w-8 h-8 rounded-lg" />
-              <span className="text-xl font-bold dark:text-white">MySmartBasket</span>
+              <span className="text-xl font-bold dark:text-white">MySmartBasket<sup className="ml-0.5 text-[0.55em] font-bold">®</sup></span>
             </div>
             <p className="text-slate-500 dark:text-slate-400 max-w-sm mb-6">
               Compara. Ahorra. Disfruta.
@@ -1830,7 +1830,7 @@ export default function App() {
         </div>
 
         <div className="max-w-7xl mx-auto mt-16 pt-8 border-t border-slate-100 dark:border-slate-800 flex flex-col md:flex-row justify-between items-center gap-4 text-slate-400 text-sm">
-          <p>© {year} MySmartBasket. Todos los derechos reservados.</p>
+          <p>© {year} MySmartBasket®. Todos los derechos reservados.</p>
           <div className="flex gap-8">
             <a href="/privacidad.html"              className="hover:text-slate-600 transition-colors">Privacidad</a>
             <a href="/terminos.html"                className="hover:text-slate-600 transition-colors">Términos</a>
